@@ -1,0 +1,31 @@
+﻿@page
+@model Self5_WebApplication_razor_page_book.Pages.BookList.IndexModel
+@{
+}
+<div class="form-group row">
+    <div class="col-8">
+        <h2 class="text-primary">Book Record</h2>
+    </div>
+    <div class="col-4">
+        <a asp-page="Upsert" class="btn btn-info form-control"><i class="fa-solid fa-plus"></i>Add New Book</a>
+    </div>
+</div>
+<div class="container rounded border m-2 p-2">
+    <table id="tblData" class="table table-bordered table-striped">
+        <thead>
+            <tr>
+                <th>Title</th>
+                <th>Author</th>
+                <th>Description</th>
+                <th>ISBN</th>
+                <th>Price</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+    </table>
+
+</div>
+@section Scripts
+{
+    <script src="~/js/Book.js"></script>
+}
